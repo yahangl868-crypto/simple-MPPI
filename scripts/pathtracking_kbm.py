@@ -253,7 +253,7 @@ if __name__ == "__main__":
     # test simulation with example control input
     sim_step = 100
     delta_t = 0.05
-    ref_path = np.genfromtxt('./data/ovalpath.csv', delimiter=',', skip_header=1)
+    ref_path = np.genfromtxt('../data/ovalpath.csv', delimiter=',', skip_header=1)
     vehicle = Vehicle(ref_path=ref_path[:, 0:2])
     for i in range(sim_step):
         vehicle.update(u=[0.6 * np.sin(i/3.0), 2.2 * np.sin(i/10.0)], delta_t=delta_t) # u is the control input to the vehicle, [ steer[rad], accel[m/s^2] ]
